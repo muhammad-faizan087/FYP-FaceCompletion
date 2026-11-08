@@ -137,7 +137,7 @@ def evaluate_category(
         hole_psnr = 10 * math.log10(4.0 / hole_mse)
 
     # Full-image metrics
-    full_psnr = psnr_metric.compute().item()
+    # full_psnr = psnr_metric.compute().item()
 
     full_ssim = ssim_metric.compute().item()
 
@@ -148,7 +148,7 @@ def evaluate_category(
         "skipped": skipped_samples,
         "hole_mae": hole_mae,
         "hole_psnr": hole_psnr,
-        "full_psnr": full_psnr,
+        # "full_psnr": full_psnr,
         "full_ssim": full_ssim,
         "full_lpips": full_lpips,
     }
@@ -252,7 +252,7 @@ def main():
         print("Skipped samples:", results["skipped"])
         print("Hole MAE:", round(results["hole_mae"], 5))
         print("Hole PSNR:", round(results["hole_psnr"], 3))
-        print("Full PSNR:", round(results["full_psnr"], 3))
+        # print("Full PSNR:", round(results["full_psnr"], 3))
         print("Full SSIM:", round(results["full_ssim"], 4))
         print("Full LPIPS:", round(results["full_lpips"], 4))
 
@@ -269,7 +269,7 @@ def main():
         "skipped",
         "hole_mae",
         "hole_psnr",
-        "full_psnr",
+        # "full_psnr",
         "full_ssim",
         "full_lpips",
     ]
