@@ -1,9 +1,9 @@
 from pathlib import Path
 
 # Dataset configuration
-DATA_MODE = "full"  # "partial" or "full"
+DATA_MODE = "partial"  # "partial" or "full"
 
-RESUME_TRAINING = True
+RESUME_TRAINING = False
 
 # Colab runtime image directory
 IMG_DIR = "/content/celebahq256/all"
